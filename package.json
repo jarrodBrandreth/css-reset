@@ -1,0 +1,11 @@
+{
+  "name": "css-reset",
+  "version": "1.0.0",
+  "description": "a node script that generates a css reset file",
+  "type": "module",
+  "bin": {
+    "css-reset": "./bin/index.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
